@@ -4,7 +4,7 @@ import type {
   ReadApplicationVersionConfig,
   CreateApplicationVersionConfig,
   CreateEnvironmentVariable
-} from './types';
+} from './types.js';
 
 export function validateUuid(value: string, fieldName: string): void {
   const uuidRegex = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
