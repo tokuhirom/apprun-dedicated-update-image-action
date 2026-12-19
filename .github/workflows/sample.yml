@@ -21,11 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Update AppRun application
         id: update
-        uses: tokuhirom/apprun-dedicated-update-image-action@v1
+        uses: tokuhirom/apprun-dedicated-update-image-action@4478306ec6ed23cc9f06002fd8a9081c94f4e614 # v1
         with:
           applicationID: ${{ vars.APPRUN_DEDICATED_APPLICATION_ID }}
           sakuraAccessToken: ${{ vars.SAKURA_ACCESS_TOKEN }}
