@@ -1,4 +1,4 @@
-import type { ListVersionsResponse, GetVersionResponse, CreateVersionResponse, CreateApplicationVersionConfig, GetApplicationResponse, ListApplicationsResponse } from './types';
+import type { ListVersionsResponse, GetVersionResponse, CreateVersionResponse, CreateApplicationVersionConfig, GetApplicationResponse, ListApplicationsResponse } from './types.js';
 export declare class AppRunApiClient {
     private client;
     private baseUrl;

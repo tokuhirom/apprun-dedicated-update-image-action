@@ -1,11 +1,12 @@
+import { describe, expect, test } from 'vitest';
 import {
   validateUuid,
   validateImageName,
   parseApplicationIDs,
   findActiveVersion,
   prepareNewVersionConfig
-} from '../src/utils';
-import type { ApplicationVersionSummary, ReadApplicationVersionConfig } from '../src/types';
+} from '../src/utils.js';
+import type { ApplicationVersionSummary, ReadApplicationVersionConfig } from '../src/types.js';
 
 describe('Input Validation', () => {
   describe('validateUuid', () => {

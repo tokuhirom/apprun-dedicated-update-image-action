@@ -9,7 +9,7 @@ import type {
   GetApplicationResponse,
   ListApplicationsResponse,
   ApiError
-} from './types';
+} from './types.js';
 
 export class AppRunApiClient {
   private client: HttpClient;

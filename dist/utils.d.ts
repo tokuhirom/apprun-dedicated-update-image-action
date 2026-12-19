@@ -1,4 +1,4 @@
-import type { ApplicationVersionSummary, ReadApplicationVersionConfig, CreateApplicationVersionConfig } from './types';
+import type { ApplicationVersionSummary, ReadApplicationVersionConfig, CreateApplicationVersionConfig } from './types.js';
 export declare function validateUuid(value: string, fieldName: string): void;
 export declare function parseApplicationIDs(value: string): string[];
 export declare function validateImageName(image: string): void;

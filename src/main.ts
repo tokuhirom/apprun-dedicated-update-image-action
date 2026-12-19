@@ -1,13 +1,13 @@
 import * as core from '@actions/core';
-import { AppRunApiClient } from './api-client';
-import type { ApplicationSummary } from './types';
+import { AppRunApiClient } from './api-client.js';
+import type { ApplicationSummary } from './types.js';
 import {
   parseApplicationIDs,
   validateUuid,
   validateImageName,
   findActiveVersion,
   prepareNewVersionConfig
-} from './utils';
+} from './utils.js';
 
 interface UpdateResult {
   applicationID: string;

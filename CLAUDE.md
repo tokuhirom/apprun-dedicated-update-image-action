@@ -68,7 +68,7 @@ The action performs a **blue-green deployment** by creating a new version rather
 ### Build Output
 
 - `lib/` - TypeScript compilation output (gitignored)
-- `dist/index.js` - Bundled file with all dependencies (961kB, **must be committed**)
+- `dist/index.js` - Bundled file with all dependencies (≈1MB, **must be committed**)
 - `dist/` also contains type definitions and source maps
 
 ## API Endpoints Reference

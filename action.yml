@@ -32,5 +32,5 @@ outputs:
     description: 'The activated version number(s). Comma-separated if multiple applications were updated. (same as version if activate=true, otherwise the previously active version)'
 
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
