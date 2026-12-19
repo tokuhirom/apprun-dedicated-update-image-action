@@ -4,7 +4,7 @@
   "description": "GitHub Action to update AppRun Dedicated application images",
   "main": "dist/index.js",
   "overrides": {
-    "undici": ">=6.23.0"
+    "undici": "^7.30.5"
   },
   "scripts": {
     "build": "tsc",
